@@ -236,7 +236,8 @@ def page(l):
     a(f'<article class="card art-card"><div class="art" role="img" aria-label="{e(t["ill"])}">{ART["robot"]}</div>\n<h3>{e(t["rb"])}</h3>\n<p>{e(t["rb_p"])}</p></article>\n</div>')
     a(f'<h3 class="sub">{e(t["courses"])}</h3>')
     for n, (name, text) in enumerate(t['co']):
-        a(f'<details id="course-{n}">\n<summary>{e(name)}</summary>\n<div class="course-body"><p>{e(text)}</p>{zoom(COURSE_IMG[n], COURSE_ALT[l][n], 'courses', 'course-zoom')}</div>\n</details>')
+        zb = zoom(COURSE_IMG[n], COURSE_ALT[l][n], 'courses', 'course-zoom')
+        a(f'<details id="course-{n}">\n<summary>{e(name)}</summary>\n<div class="course-body"><p>{e(text)}</p>{zb}</div>\n</details>')
     a('</section>')
     # certificates (same frame size for all, no dates shown; dates are on the certificates)
     a(f'<section id="certificates">\n<h2>{e(t["certs"])}</h2>\n<div class="grid certs">')

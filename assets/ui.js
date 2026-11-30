@@ -69,11 +69,13 @@ document.querySelectorAll('a[data-user]').forEach(link => {
 });
 
 const header = document.querySelector('header');
-new ResizeObserver(() => {
+function syncHeaderHeight() {
   if (!nav.classList.contains('open')) {
-    root.style.setProperty('--header-height', header.offsetHeight + 'px');
+    root.style.setProperty('--header-h', header.offsetHeight + 'px');
   }
-}).observe(header);
+}
+syncHeaderHeight();
+new ResizeObserver(syncHeaderHeight).observe(header);
 
 const dialog = document.querySelector('#lightbox');
 const fullImage = dialog.querySelector('img');

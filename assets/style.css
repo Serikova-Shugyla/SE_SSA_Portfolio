@@ -4,10 +4,10 @@
 @font-face{font-family:'Noto Local';font-weight:400;font-style:italic;font-display:swap;src:url('fonts/noto-italic.woff') format('woff')}
 :root{--bg:#eef5f8;--surface:#fff;--ink:#0c2231;--muted:#40596a;--line:#c3d5de;--accent:#0b6a93;--on-accent:#fff;--gold:#e0a21b;--focus:#0b6a93;
 --display:'Unbounded','Noto Local','Noto Sans',system-ui,sans-serif;--body:'Manrope','Noto Local','Noto Sans',system-ui,sans-serif;
---head-h:64px;color-scheme:light}
+--head-h:64px;--header-h:64px;color-scheme:light}
 :root[data-theme=dark]{--bg:#08161f;--surface:#0f2431;--ink:#e8f1f5;--muted:#9fb6c3;--line:#21404f;--accent:#6cc3e8;--on-accent:#08161f;--gold:#f2bd3e;--focus:#f2bd3e;color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 12px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-text-size-adjust:100%;transition:background .25s,color .25s}
 img,svg{max-width:100%;display:block}
 a{color:inherit}
@@ -97,7 +97,7 @@ summary::after{content:'+';color:var(--accent);font-size:1.5rem;line-height:1}
 details[open] summary::after{content:'−'}
 .course-body{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:0 0 22px;animation:open .3s ease}
 .course-body p{max-width:60ch;color:var(--muted)}
-.zoom{padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;overflow:hidden;display:block}
+.zoom{padding:0;border:1px solid var(--line);background:var(--surface);cursor:zoom-in;overflow:hidden;display:block}
 .course-zoom{flex:none;width:min(100%,340px);border-radius:14px}.course-zoom img{width:100%;height:auto}
 @keyframes open{from{opacity:0;transform:translateY(-6px)}}
 
@@ -130,13 +130,13 @@ dialog button{position:absolute;background:var(--gold);color:#08161f;border:0;bo
 /* tablet & mobile */
 @media (max-width:1100px){
  #menu{display:inline-block}
- nav{display:none;position:absolute;top:var(--head-h);left:0;right:0;flex-direction:column;gap:0;padding:8px clamp(16px,4vw,48px) 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+ nav{display:none;position:absolute;top:var(--header-h);left:0;right:0;flex-direction:column;gap:0;padding:8px clamp(16px,4vw,48px) 16px;background:var(--bg);border-bottom:1px solid var(--line)}
  nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line)}
  .brand{margin-right:auto}
 }
 @media (max-width:900px){
  main>.hero{grid-template-columns:1fr;align-content:center}
- .portrait{order:-1;width:min(40vw,170px,calc((100svh - 480px)*.75));justify-self:start}
+ .portrait{order:-1;width:min(40vw,170px);justify-self:start}
  .about-grid,.school-row,.projects,.ints{grid-template-columns:1fr}
  .goals li{grid-template-columns:1fr}
  .uni{flex-direction:column;align-items:flex-start}

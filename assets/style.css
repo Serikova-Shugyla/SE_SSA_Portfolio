@@ -137,6 +137,8 @@ dialog button{position:absolute;background:var(--gold);color:#08161f;border:0;bo
 @media (max-width:900px){
  main>.hero{grid-template-columns:1fr;align-content:center}
  .portrait{order:-1;width:min(40vw,170px);justify-self:start}
+ .trend{opacity:.18}
+ .hero-text{position:relative;z-index:1}
  .about-grid,.school-row,.projects,.ints{grid-template-columns:1fr}
  .goals li{grid-template-columns:1fr}
  .uni{flex-direction:column;align-items:flex-start}

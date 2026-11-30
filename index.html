@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serikova Shugyla · SSA portfolio</title>
+<meta name="description" content="Portfolio of Shugyla Serikova, third-year Information Systems student at KBTU and aspiring data analyst: projects, education, certificates and goals.">
+<meta name="theme-color" content="#08161f">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="kk" href="kk.html">
+<link rel="alternate" hreflang="ru" href="ru.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap&subset=cyrillic,cyrillic-ext,latin">
+<script>try{var s=localStorage.getItem("ssa-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=s}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/ui.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="#main">SSA<span> portfolio</span></a>
+<nav id="site-nav">
+<a href="#about">About me</a>
+<a href="#work">Projects</a>
+<a href="#edu">Education</a>
+<a href="#certificates">Certificates</a>
+<a href="#life">Interests</a>
+<a href="#goals">My goals</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="controls">
+<div class="lang" role="group" aria-label="Language">
+<a data-language="kk" href="kk.html" lang="kk" hreflang="kk">ҚАЗ</a>
+<a data-language="ru" href="ru.html" lang="ru" hreflang="ru">РУС</a>
+<a data-language="en" href="index.html" lang="en" hreflang="en" aria-current="page">ENG</a>
+</div>
+<button id="theme" type="button" aria-label="Toggle dark theme" title="Toggle dark theme"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<svg class="trend" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="grid" d="M0 125H800M0 250H800M0 375H800"/><path class="line" pathLength="1" d="M0 430C90 410 150 330 230 345S350 260 430 250 560 160 640 130 740 60 800 40"/><g class="dots"><circle cx="230" cy="345" r="6"/><circle cx="430" cy="250" r="6"/><circle cx="640" cy="130" r="6"/><circle cx="800" cy="40" r="6"/></g></svg>
+<div class="hero-text">
+<h1><span>Serikova</span><span>Shugyla</span></h1>
+<p class="role">IT student · future data analyst</p>
+<blockquote class="quote"><p>“It always seems impossible until it’s done.”</p><footer>Nelson Mandela</footer></blockquote>
+<a class="cta" href="#work">See my projects</a>
+</div>
+<figure class="portrait"><img src="assets/portrait.jpg" width="853" height="1280" alt="Portrait of Shugyla Serikova"></figure>
+</section>
+<section id="about">
+<h2>About me</h2>
+<div class="about-grid">
+<p class="bio">I am a third-year Information Systems student at KBTU. I like collecting, cleaning and analysing data, and SQL, Excel and Python are the tools I reach for first. In team projects I have built a web frontend and a sign-in backend, and I am now looking for a data analyst internship.</p>
+<div class="skills">
+<h3>Data</h3>
+<ul><li>SQL</li><li>Excel</li><li>Python</li><li>Power BI</li></ul>
+<h3>Web</h3>
+<ul><li>Frontend</li><li>Interface design</li><li>Backend authentication</li></ul>
+</div>
+</div>
+</section>
+<section id="work">
+<h2>Selected projects</h2>
+<div class="grid projects">
+<article class="project">
+<button class="project-preview" type="button" aria-haspopup="dialog" aria-label="Open the interface: MiniLMS">
+<img src="assets/projects/minilms-dashboard.webp" alt="Student dashboard" loading="lazy">
+<img src="assets/projects/minilms-journal.webp" alt="Student journal" loading="lazy" hidden>
+<span class="hint">Open the interface · 2</span></button>
+<small>Team project · Frontend · Interface design</small>
+<h3>MiniLMS</h3>
+<p>A learning platform for students and teachers. My contribution was frontend development and interface design.</p>
+</article>
+<article class="project">
+<button class="project-preview" type="button" aria-haspopup="dialog" aria-label="Open the interface: EqualWork">
+<img src="assets/projects/equalwork-overview.webp" alt="Inclusive Job Search scenario" loading="lazy">
+<img src="assets/projects/equalwork-research.webp" alt="Research choices and outcomes" loading="lazy" hidden>
+<span class="hint">Open the interface · 2</span></button>
+<small>Pair project · Game scenario · SDG 10</small>
+<h3>EqualWork</h3>
+<p>A game scenario we developed in a pair for KBTU GameLab’s DPG Simulator about accessible employment for people with disabilities. It is connected to SDG 10, Reduced Inequalities.</p>
+</article>
+<article class="project">
+<button class="project-preview" type="button" aria-haspopup="dialog" aria-label="Open the interface: DayBuddy">
+<img src="assets/projects/daybuddy-feed.webp" alt="DayBuddy activity feed" loading="lazy">
+<img src="assets/projects/daybuddy-login.webp" alt="Sign in" loading="lazy" hidden>
+<img src="assets/projects/daybuddy-signup.webp" alt="Create an account" loading="lazy" hidden>
+<span class="hint">Open the interface · 3</span></button>
+<small>Team web project · Backend · Authentication</small>
+<h3>DayBuddy</h3>
+<p>A web project for finding companions for shared activities. My contribution focused on backend authentication and the sign-in flow.</p>
+</article>
+</div>
+</section>
+<section id="edu">
+<h2>Education</h2>
+<article class="uni">
+<div class="uni-logo"><img src="assets/kbtu-logo.png" width="250" height="251" alt="KBTU"></div>
+<div>
+<h3 class="uni-name">Kazakh-British Technical University</h3>
+<p class="uni-school">School of Information Technology and Engineering</p>
+<p class="edu-meta">Information Systems · Year 3 · 2024–2028</p>
+<p class="chips"><span>SITE</span><span>IS</span></p>
+</div>
+</article>
+<div class="school-row">
+<article class="card art-card"><div class="art" role="img" aria-label="Abstract illustration"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 68h104M16 68V34l44-22 44 22v34"/><path d="M44 68V50a16 16 0 0 1 32 0v18M16 34h88"/></svg></div>
+<h3>Beineu Gymnasium</h3>
+<p>Beineu district, Mangystau Region. I did well in mathematics and informatics and chose them for the university entrance test (UNT) that took me to KBTU.</p></article>
+<article class="card art-card"><div class="art" role="img" aria-label="Abstract illustration"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="30" y="22" width="60" height="38" rx="8"/><circle cx="48" cy="40" r="6"/><circle cx="72" cy="40" r="6"/><path d="M60 22V10M54 10h12M48 52h24M20 36v10M100 36v10"/></svg></div>
+<h3>Robotics &amp; olympiads</h3>
+<p>At school I was involved in robotics and took part in informatics olympiads.</p></article>
+</div>
+<h3 class="sub">Coursework</h3>
+<details id="course-0">
+<summary>Enterprise Architecture</summary>
+<div class="course-body"><p>I studied the phases of enterprise architecture and how large companies use IT to enter the market in new ways.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Enterprise architecture layers: Business, Data, Application, Technology"><img src="assets/courses/enterprise-architecture.png" width="927" height="620" alt="Enterprise architecture layers: Business, Data, Application, Technology" loading="lazy"></button></div>
+</details>
+<details id="course-1">
+<summary>Fundamentals of Business for Information Systems</summary>
+<div class="course-body"><p>I analysed business cases and connected proposed solutions to real situations.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Fundamental roles of information systems in business"><img src="assets/courses/business-is.png" width="960" height="720" alt="Fundamental roles of information systems in business" loading="lazy"></button></div>
+</details>
+<details id="course-2">
+<summary>Databases</summary>
+<div class="course-body"><p>I used database management systems to store, search, update and manage data quickly and reliably.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Database storage illustration"><img src="assets/courses/databases.png" width="740" height="740" alt="Database storage illustration" loading="lazy"></button></div>
+</details>
+<details id="course-3">
+<summary>Web Development</summary>
+<div class="course-body"><p>I learned the difference between frontend and backend by building a real website and defending the team project at the end of the semester.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Web application development: databases, platforms and languages"><img src="assets/courses/web-development.png" width="428" height="429" alt="Web application development: databases, platforms and languages" loading="lazy"></button></div>
+</details>
+<details id="course-4">
+<summary>Ethical Digital Design</summary>
+<div class="course-body"><p>I learned to design accessible interfaces with people’s rights and emotions in mind, not only appearance.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Ethical interface design wheel: inclusion, privacy, autonomy, transparency, well-being"><img src="assets/courses/ethical-design.png" width="1200" height="900" alt="Ethical interface design wheel: inclusion, privacy, autonomy, transparency, well-being" loading="lazy"></button></div>
+</details>
+</section>
+<section id="certificates">
+<h2>Certificates</h2>
+<div class="grid certs">
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="PowerBI for Beginners: Sales Data Exploration"><img loading="lazy" width="2000" height="1333" alt="PowerBI for Beginners: Sales Data Exploration" src="assets/certificates/course-1.jpg"></button>
+<h3 lang="en">PowerBI for Beginners: Sales Data Exploration</h3>
+<p>Coursera</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Core Generative AI Skills"><img loading="lazy" width="2000" height="1333" alt="Core Generative AI Skills" src="assets/certificates/course-2.jpg"></button>
+<h3 lang="en">Core Generative AI Skills</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Introduction to Modern AI"><img loading="lazy" width="2000" height="1333" alt="Introduction to Modern AI" src="assets/certificates/course-3.jpg"></button>
+<h3 lang="en">Introduction to Modern AI</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Prompt Like an Engineer"><img loading="lazy" width="2000" height="1333" alt="Prompt Like an Engineer" src="assets/certificates/course-4.jpg"></button>
+<h3 lang="en">Prompt Like an Engineer</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Introduction to Cybersecurity"><img loading="lazy" width="2000" height="1333" alt="Introduction to Cybersecurity" src="assets/certificates/course-5.jpg"></button>
+<h3 lang="en">Introduction to Cybersecurity</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Build your Resume with AI"><img loading="lazy" width="2000" height="1333" alt="Build your Resume with AI" src="assets/certificates/course-6.jpg"></button>
+<h3 lang="en">Build your Resume with AI</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Build your Resume with AI"><img loading="lazy" width="2000" height="1333" alt="Build your Resume with AI" src="assets/certificates/course-7.jpg"></button>
+<h3 lang="en">Build your Resume with AI</h3>
+<p>Cisco Networking Academy</p></article>
+</div>
+</section>
+<section id="life">
+<h2>Interests</h2>
+<div class="grid ints">
+<article class="card art-card"><div class="art" role="img" aria-label="Abstract illustration"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="14" y="48" width="92" height="14" rx="2"/><rect x="22" y="32" width="76" height="14" rx="2"/><rect x="30" y="16" width="60" height="14" rx="2"/><path d="M38 23h24M30 39h30M22 55h40"/></svg></div>
+<h3>On my bookshelf</h3>
+<p>I read only in Kazakh. Right now I am reading “Özbekäli jäne mädeni maidan” and Abai’s Book of Words.</p></article>
+<article class="card art-card"><div class="art" role="img" aria-label="Abstract illustration"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="60" cy="38" r="26"/><path d="M34 38a13 13 0 0 1 26 0 13 13 0 0 0 26 0M10 66q10-8 20 0t20 0 20 0 20 0"/></svg></div>
+<h3>Korean language &amp; culture</h3>
+<p>Watching Korean series and shows sparked my interest in Korea and helped me pick up some of the language.</p></article>
+<article class="card art-card"><div class="art" role="img" aria-label="Abstract illustration"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M60 52S34 36 34 22a13 13 0 0 1 26-3 13 13 0 0 1 26 3c0 14-26 30-26 30z"/><path d="M12 66h96M26 58q12 8 34 8t34-8"/></svg></div>
+<h3>Volunteering</h3>
+<p>This year I volunteered at the student welcome event for KBTU’s 25th anniversary: my first big volunteering experience, with many new people and friends.</p></article>
+</div>
+</section>
+<section id="goals">
+<h2>My goals</h2>
+<ol class="goals">
+<li><h3>SQL</h3><p>Practise joins and window functions by analysing monthly sales data and explaining one meaningful trend.</p></li>
+<li><h3>Power BI</h3><p>Clean a dataset with Power Query, write DAX measures and build a sales dashboard.</p></li>
+<li><h3>Python &amp; open data</h3><p>Analyse a public dataset with pandas and document the findings in a GitHub repository.</p></li>
+<li><h3>GitHub portfolio</h3><p>Publish two small analysis projects with a clear README, charts and conclusions.</p></li>
+<li><h3>Internship</h3><p>Apply for a data analyst internship once the portfolio is ready, and keep growing hard and soft skills.</p></li>
+</ol>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<ul class="links">
+<li><a class="mail" href="#contact" data-user="s_serikova" data-domain="kbtu.kz" data-label="Write to me in Outlook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Outlook</span></a></li>
+<li><a href="https://github.com/Serikova-Shugyla" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></li>
+<li><a href="https://www.linkedin.com/in/shugyla-serikova-b15994382" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg><span>LinkedIn</span></a></li>
+</ul>
+<details class="privacy"><summary>Privacy</summary><p>This site shares only information and images I have approved: no address, phone number or grades. It uses no cookies or analytics. Your language and theme choice is saved in this browser only. Fonts are loaded from Google Fonts. The GitHub and LinkedIn links lead to external sites.</p></details>
+</section>
+</main>
+<footer class="site-footer"><span>SSA portfolio</span><span>KBTU · 2024–2028</span></footer>
+<dialog id="lightbox" aria-label="Open the interface">
+<button class="lb-close" type="button" aria-label="Close">✕</button>
+<figure><img alt=""><figcaption></figcaption></figure>
+<button class="lb-prev" type="button" aria-label="Previous">←</button>
+<button class="lb-next" type="button" aria-label="Next">→</button>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Серикова Шугыла · SSA portfolio</title>
+<meta name="description" content="Портфолио Шугылы Сериковой, студентки третьего курса КБТУ по направлению «Информационные системы» и будущего аналитика данных: проекты, образование, сертификаты, цели.">
+<meta name="theme-color" content="#08161f">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="kk" href="kk.html">
+<link rel="alternate" hreflang="ru" href="ru.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap&subset=cyrillic,cyrillic-ext,latin">
+<script>try{var s=localStorage.getItem("ssa-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=s}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/ui.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header>
+<a class="brand" href="#main">SSA<span> portfolio</span></a>
+<nav id="site-nav">
+<a href="#about">Обо мне</a>
+<a href="#work">Проекты</a>
+<a href="#edu">Образование</a>
+<a href="#certificates">Сертификаты</a>
+<a href="#life">Интересы</a>
+<a href="#goals">Мои цели</a>
+<a href="#contact">Контакты</a>
+</nav>
+<div class="controls">
+<div class="lang" role="group" aria-label="Язык">
+<a data-language="kk" href="kk.html" lang="kk" hreflang="kk">ҚАЗ</a>
+<a data-language="ru" href="ru.html" lang="ru" hreflang="ru" aria-current="page">РУС</a>
+<a data-language="en" href="index.html" lang="en" hreflang="en">ENG</a>
+</div>
+<button id="theme" type="button" aria-label="Переключить тёмную тему" title="Переключить тёмную тему"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+<button id="menu" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<svg class="trend" viewBox="0 0 800 500" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="grid" d="M0 125H800M0 250H800M0 375H800"/><path class="line" pathLength="1" d="M0 430C90 410 150 330 230 345S350 260 430 250 560 160 640 130 740 60 800 40"/><g class="dots"><circle cx="230" cy="345" r="6"/><circle cx="430" cy="250" r="6"/><circle cx="640" cy="130" r="6"/><circle cx="800" cy="40" r="6"/></g></svg>
+<div class="hero-text">
+<h1><span>Серикова</span><span>Шугыла</span></h1>
+<p class="role">Студентка-айтишница · будущий аналитик данных</p>
+<blockquote class="quote"><p>«Это всегда кажется невозможным, пока не будет сделано».</p><footer>Нельсон Мандела</footer></blockquote>
+<a class="cta" href="#work">Посмотреть проекты</a>
+</div>
+<figure class="portrait"><img src="assets/portrait.jpg" width="853" height="1280" alt="Портрет Шугылы Сериковой"></figure>
+</section>
+<section id="about">
+<h2>Обо мне</h2>
+<div class="about-grid">
+<p class="bio">Я студентка третьего курса КБТУ по направлению «Информационные системы». Мне нравится собирать, очищать и анализировать данные, а SQL, Excel и Python — мои основные инструменты. В командных проектах я делала веб-фронтенд и бэкенд для входа в систему, а сейчас ищу стажировку аналитика данных.</p>
+<div class="skills">
+<h3>Данные</h3>
+<ul><li>SQL</li><li>Excel</li><li>Python</li><li>Power BI</li></ul>
+<h3>Веб</h3>
+<ul><li>Фронтенд</li><li>Дизайн интерфейсов</li><li>Бэкенд-аутентификация</li></ul>
+</div>
+</div>
+</section>
+<section id="work">
+<h2>Избранные проекты</h2>
+<div class="grid projects">
+<article class="project">
+<button class="project-preview" type="button" aria-haspopup="dialog" aria-label="Открыть интерфейс: MiniLMS">
+<img src="assets/projects/minilms-dashboard.webp" alt="Панель студента" loading="lazy">
+<img src="assets/projects/minilms-journal.webp" alt="Журнал студента" loading="lazy" hidden>
+<span class="hint">Открыть интерфейс · 2</span></button>
+<small>Командный проект · Фронтенд · Дизайн интерфейса</small>
+<h3>MiniLMS</h3>
+<p>Учебная платформа для студентов и преподавателей. Мой вклад — фронтенд-разработка и дизайн интерфейса.</p>
+</article>
+<article class="project">
+<button class="project-preview" type="button" aria-haspopup="dialog" aria-label="Открыть интерфейс: EqualWork">
+<img src="assets/projects/equalwork-overview.webp" alt="Сценарий «Inclusive Job Search»" loading="lazy">
+<img src="assets/projects/equalwork-research.webp" alt="Выбор в исследовании и последствия" loading="lazy" hidden>
+<span class="hint">Открыть интерфейс · 2</span></button>
+<small>Проект в паре · Игровой сценарий · ЦУР 10</small>
+<h3>EqualWork</h3>
+<p>В паре мы создали сценарий для DPG Simulator от KBTU GameLab о доступном трудоустройстве людей с инвалидностью. Сценарий связан с ЦУР 10 — сокращением неравенства.</p>
+</article>
+<article class="project">
+<button class="project-preview" type="button" aria-haspopup="dialog" aria-label="Открыть интерфейс: DayBuddy">
+<img src="assets/projects/daybuddy-feed.webp" alt="Лента активностей DayBuddy" loading="lazy">
+<img src="assets/projects/daybuddy-login.webp" alt="Вход" loading="lazy" hidden>
+<img src="assets/projects/daybuddy-signup.webp" alt="Создание аккаунта" loading="lazy" hidden>
+<span class="hint">Открыть интерфейс · 3</span></button>
+<small>Командный веб-проект · Бэкенд · Аутентификация</small>
+<h3>DayBuddy</h3>
+<p>Веб-проект для поиска компании для совместного досуга. Мой вклад — аутентификация на бэкенде и процесс входа в систему.</p>
+</article>
+</div>
+</section>
+<section id="edu">
+<h2>Образование</h2>
+<article class="uni">
+<div class="uni-logo"><img src="assets/kbtu-logo.png" width="250" height="251" alt="KBTU"></div>
+<div>
+<h3 class="uni-name">Казахстанско-Британский технический университет</h3>
+<p class="uni-school">Школа информационных технологий и инженерии</p>
+<p class="edu-meta">Информационные системы · 3-й курс · 2024–2028</p>
+<p class="chips"><span>ШИТиИ</span><span>ИС</span></p>
+</div>
+</article>
+<div class="school-row">
+<article class="card art-card"><div class="art" role="img" aria-label="Абстрактная иллюстрация"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 68h104M16 68V34l44-22 44 22v34"/><path d="M44 68V50a16 16 0 0 1 32 0v18M16 34h88"/></svg></div>
+<h3>Бейнеуская гимназия</h3>
+<p>Бейнеуский район Мангистауской области. Хорошо училась по математике и информатике, выбрала их для ЕНТ и поступила в КБТУ.</p></article>
+<article class="card art-card"><div class="art" role="img" aria-label="Абстрактная иллюстрация"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="30" y="22" width="60" height="38" rx="8"/><circle cx="48" cy="40" r="6"/><circle cx="72" cy="40" r="6"/><path d="M60 22V10M54 10h12M48 52h24M20 36v10M100 36v10"/></svg></div>
+<h3>Робототехника и олимпиады</h3>
+<p>В школе я занималась робототехникой и участвовала в олимпиадах по информатике.</p></article>
+</div>
+<h3 class="sub">Изученные дисциплины</h3>
+<details id="course-0">
+<summary>Архитектура предприятия</summary>
+<div class="course-body"><p>Изучила этапы архитектуры предприятия и то, как крупные компании используют ИТ, чтобы выходить на рынок по-новому.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Слои архитектуры предприятия: бизнес, данные, приложения, технологии"><img src="assets/courses/enterprise-architecture.png" width="927" height="620" alt="Слои архитектуры предприятия: бизнес, данные, приложения, технологии" loading="lazy"></button></div>
+</details>
+<details id="course-1">
+<summary>Основы бизнеса для информационных систем</summary>
+<div class="course-body"><p>Разбирала бизнес-кейсы и связывала предлагаемые решения с реальными ситуациями.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Основные роли информационных систем в бизнесе"><img src="assets/courses/business-is.png" width="960" height="720" alt="Основные роли информационных систем в бизнесе" loading="lazy"></button></div>
+</details>
+<details id="course-2">
+<summary>Базы данных</summary>
+<div class="course-body"><p>Работала с системами управления базами данных: быстро хранить, искать, обновлять данные и управлять ими.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Иллюстрация хранения данных"><img src="assets/courses/databases.png" width="740" height="740" alt="Иллюстрация хранения данных" loading="lazy"></button></div>
+</details>
+<details id="course-3">
+<summary>Веб-разработка</summary>
+<div class="course-body"><p>Поняла разницу между фронтендом и бэкендом, создав настоящий сайт; в конце семестра мы защитили командный проект.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Разработка веб-приложений: базы данных, платформы и языки"><img src="assets/courses/web-development.png" width="428" height="429" alt="Разработка веб-приложений: базы данных, платформы и языки" loading="lazy"></button></div>
+</details>
+<details id="course-4">
+<summary>Этичный цифровой дизайн</summary>
+<div class="course-body"><p>Училась проектировать доступные сайты с учётом прав и эмоций людей, а не только внешней красоты.</p><button class="zoom course-zoom" type="button" aria-haspopup="dialog" aria-label="Колесо этичного дизайна интерфейсов: инклюзия, приватность, автономия, прозрачность, благополучие"><img src="assets/courses/ethical-design.png" width="1200" height="900" alt="Колесо этичного дизайна интерфейсов: инклюзия, приватность, автономия, прозрачность, благополучие" loading="lazy"></button></div>
+</details>
+</section>
+<section id="certificates">
+<h2>Сертификаты</h2>
+<div class="grid certs">
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="PowerBI for Beginners: Sales Data Exploration"><img loading="lazy" width="2000" height="1333" alt="PowerBI for Beginners: Sales Data Exploration" src="assets/certificates/course-1.jpg"></button>
+<h3 lang="en">PowerBI for Beginners: Sales Data Exploration</h3>
+<p>Coursera</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Core Generative AI Skills"><img loading="lazy" width="2000" height="1333" alt="Core Generative AI Skills" src="assets/certificates/course-2.jpg"></button>
+<h3 lang="en">Core Generative AI Skills</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Introduction to Modern AI"><img loading="lazy" width="2000" height="1333" alt="Introduction to Modern AI" src="assets/certificates/course-3.jpg"></button>
+<h3 lang="en">Introduction to Modern AI</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Prompt Like an Engineer"><img loading="lazy" width="2000" height="1333" alt="Prompt Like an Engineer" src="assets/certificates/course-4.jpg"></button>
+<h3 lang="en">Prompt Like an Engineer</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Introduction to Cybersecurity"><img loading="lazy" width="2000" height="1333" alt="Introduction to Cybersecurity" src="assets/certificates/course-5.jpg"></button>
+<h3 lang="en">Introduction to Cybersecurity</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Build your Resume with AI"><img loading="lazy" width="2000" height="1333" alt="Build your Resume with AI" src="assets/certificates/course-6.jpg"></button>
+<h3 lang="en">Build your Resume with AI</h3>
+<p>KBTU Academy · Cisco Networking Academy</p></article>
+<article class="cert"><button class="zoom cert-frame" type="button" aria-haspopup="dialog" aria-label="Build your Resume with AI"><img loading="lazy" width="2000" height="1333" alt="Build your Resume with AI" src="assets/certificates/course-7.jpg"></button>
+<h3 lang="en">Build your Resume with AI</h3>
+<p>Cisco Networking Academy</p></article>
+</div>
+</section>
+<section id="life">
+<h2>Интересы</h2>
+<div class="grid ints">
+<article class="card art-card"><div class="art" role="img" aria-label="Абстрактная иллюстрация"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="14" y="48" width="92" height="14" rx="2"/><rect x="22" y="32" width="76" height="14" rx="2"/><rect x="30" y="16" width="60" height="14" rx="2"/><path d="M38 23h24M30 39h30M22 55h40"/></svg></div>
+<h3>Книжная полка</h3>
+<p>Я читаю только на казахском языке. Сейчас читаю «Өзбекәлі және мәдени майдан» и «Слова назидания» Абая.</p></article>
+<article class="card art-card"><div class="art" role="img" aria-label="Абстрактная иллюстрация"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="60" cy="38" r="26"/><path d="M34 38a13 13 0 0 1 26 0 13 13 0 0 0 26 0M10 66q10-8 20 0t20 0 20 0 20 0"/></svg></div>
+<h3>Корейский язык и культура</h3>
+<p>Интерес к Корее начался с сериалов и шоу. Благодаря им я немного выучила язык.</p></article>
+<article class="card art-card"><div class="art" role="img" aria-label="Абстрактная иллюстрация"><svg viewBox="0 0 120 76" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M60 52S34 36 34 22a13 13 0 0 1 26-3 13 13 0 0 1 26 3c0 14-26 30-26 30z"/><path d="M12 66h96M26 58q12 8 34 8t34-8"/></svg></div>
+<h3>Волонтёрство</h3>
+<p>В этом году я была волонтёром на мероприятии по приёму студентов к 25-летию КБТУ. Это мой первый большой опыт: много новых знакомств и друзей.</p></article>
+</div>
+</section>
+<section id="goals">
+<h2>Мои цели</h2>
+<ol class="goals">
+<li><h3>SQL</h3><p>Потренировать join’ы и оконные функции: проанализировать месячные продажи и объяснить один значимый тренд.</p></li>
+<li><h3>Power BI</h3><p>Очистить данные в Power Query, написать меры DAX и собрать дашборд по продажам.</p></li>
+<li><h3>Python и открытые данные</h3><p>Проанализировать открытый набор данных с помощью pandas и оформить выводы в репозитории GitHub.</p></li>
+<li><h3>Портфолио на GitHub</h3><p>Опубликовать два небольших аналитических проекта с понятным README, графиками и выводами.</p></li>
+<li><h3>Стажировка</h3><p>Когда портфолио будет готово, откликнуться на стажировку аналитика данных и продолжать развивать хард- и софт-скиллы.</p></li>
+</ol>
+</section>
+<section id="contact">
+<h2>Контакты</h2>
+<ul class="links">
+<li><a class="mail" href="#contact" data-user="s_serikova" data-domain="kbtu.kz" data-label="Написать в Outlook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Outlook</span></a></li>
+<li><a href="https://github.com/Serikova-Shugyla" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.36-3.88-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.72-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg><span>GitHub</span></a></li>
+<li><a href="https://www.linkedin.com/in/shugyla-serikova-b15994382" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg><span>LinkedIn</span></a></li>
+</ul>
+<details class="privacy"><summary>Конфиденциальность</summary><p>На сайте опубликованы только одобренные мной сведения и изображения: без адреса, номера телефона и оценок. Cookie и аналитика не используются. Выбор языка и темы сохраняется только в этом браузере. Шрифты загружаются из Google Fonts. Ссылки на GitHub и LinkedIn ведут на внешние сайты.</p></details>
+</section>
+</main>
+<footer class="site-footer"><span>SSA portfolio</span><span>KBTU · 2024–2028</span></footer>
+<dialog id="lightbox" aria-label="Открыть интерфейс">
+<button class="lb-close" type="button" aria-label="Закрыть">✕</button>
+<figure><img alt=""><figcaption></figcaption></figure>
+<button class="lb-prev" type="button" aria-label="Назад">←</button>
+<button class="lb-next" type="button" aria-label="Вперёд">→</button>
+</dialog>
+</body>
+</html>

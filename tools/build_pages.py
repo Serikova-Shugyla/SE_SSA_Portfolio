@@ -190,6 +190,7 @@ def page(l):
     alts = {l2: FILE[l2] for l2 in LANGS}
     a(f'<!doctype html>\n<html lang="{l}">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">')
     a(f'<title>{e(t["title"])}</title>\n<meta name="description" content="{e(t["desc"])}">\n<meta name="theme-color" content="#08161f">')
+    a(f'<meta property="og:type" content="website">\n<meta property="og:title" content="{e(t["title"])}">\n<meta property="og:description" content="{e(t["desc"])}">\n<meta property="og:locale" content="{ {"en": "en_US", "kk": "kk_KZ", "ru": "ru_RU"}[l] }">')
     for l2 in LANGS:
         a(f'<link rel="alternate" hreflang="{l2}" href="{FILE[l2]}">')
     a('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>')

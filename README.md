@@ -69,3 +69,9 @@ Supplied by the owner; used as coursework illustrations. Rights belong to their 
 | assets/courses/ethical-design.png | https://uxdesign.cc/guiding-the-future-of-ethical-design-796e7cc3c9b1 |
 | assets/kbtu-logo.png | https://ubt.zerdeli.app/universities/67?lang=ru (KBTU logo; the university owns the mark) |
 | assets/portrait.jpg | Owner's own photograph |
+
+## Iteration 3 (after the Bolt agentic review)
+Accepted: generator made compatible with Python versions below 3.12 (f-string quotes); `.zoom` background follows the theme; header height variable is measured and used; narrow-screen portrait width no longer depends on viewport height; hero data line is lowered to opacity .18 on screens under 900px and the text sits above it.
+Corrected: Bolt reported a sticky-header problem, but the header height is fixed at 64px in CSS; only the unused `--header-height` variable was real, so it was renamed and wired up rather than treated as a bug.
+Rejected: the `aria-pressed` flash-of-state finding, which Bolt listed and then reported as correct itself.
+Clean-up: removed the unused Vite/React/TypeScript/Tailwind/Supabase starter files and packages, the stale `backup-starter-index.html`, and the default `bolt.new` social image tags added on import; own Open Graph tags (without an external image) are now generated for all three languages.

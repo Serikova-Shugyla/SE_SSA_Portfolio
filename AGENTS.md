@@ -3,4 +3,4 @@ Keep all three pages equivalent. Preserve authorised spellings, section IDs and 
 
 
 ## Iteration 2 rules
-Edit text in tools/build_pages.py and run `python tools/build_pages.py`; never hand-edit index.html, kk.html or ru.html (they are generated). Photos are not used where none were supplied: abstract SVG illustrations stand in. Do not add a certificate date, address, phone number or grades. The KBTU mark is a placeholder until the owner supplies the official logo.
+Edit text in tools/build_pages.py and run `python tools/build_pages.py`; never hand-edit index.html, kk.html or ru.html (they are generated). Use only owner-supplied photos; interest illustrations are inline SVG drawings. Record the source of every external image in README.md. Do not add a certificate date, address, phone number or grades. The official KBTU logo is assets/kbtu-logo.png (supplied by the owner).

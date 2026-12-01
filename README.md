@@ -2,7 +2,7 @@
 Open index.html for English, kk.html for Kazakh or ru.html for Russian. Use the header to switch languages or themes. Extract the entire ZIP before opening a page. No installation is required to view the site. To change content, edit tools/build_pages.py and run `python tools/build_pages.py`.
 For local HTTP testing run python -m http.server 8000 in this folder and open http://localhost:8000.
 For a future authorised release, publish the three HTML files and assets directory together (or the dist/ folder after npm run build).
-The owner supplied the portrait, biographical information and professional profile links. The photographer was not identified. Project galleries use owner-supplied interface screenshots. Identifying names and individual scores are masked in MiniLMS images. Display and body fonts are Unbounded and Manrope (SIL Open Font License) loaded from Google Fonts, with local Noto Sans (assets/fonts/LICENSE.txt) as the fallback that also guarantees Kazakh letters. Coursework and interest illustrations are inline line drawings. Seven cropped certificate previews come from owner-supplied PDFs. Two separate issuances cover the same resume course.
+The owner supplied the portrait, biographical information and professional profile links. The photographer was not identified. Project galleries use owner-supplied interface screenshots. Identifying names and individual scores are masked in MiniLMS images. Display and body fonts are Unbounded and Manrope (SIL Open Font License) loaded from Google Fonts, with local Noto Sans (assets/fonts/LICENSE.txt) as the fallback that also guarantees Kazakh letters. Coursework images are external illustrations supplied by the owner (sources listed under Image sources); interest illustrations are inline line drawings. Seven certificate images are 2000 px renders of the owner's original PDFs. Two separate issuances cover the same resume course.
 
 ## Design decisions
 - Separate static language pages (index.html, kk.html, ru.html) are an intentional design choice, kept so the site stays plain static files suitable for InfinityFree.
@@ -53,7 +53,7 @@ The owner supplied the portrait, biographical information and professional profi
 
 ### Iteration 2b
 - Portrait replaced with the owner's new photo; official KBTU logo (assets/kbtu-logo.png) supplied by the owner.
-- Coursework illustrations are owner-supplied images found online (assets/courses/); sources are not recorded, so they must be listed or replaced before the final report.
+- Coursework illustrations are owner-supplied images found online (assets/courses/); their sources are listed under Image sources below.
 - Certificates and course images open enlarged in the dialog (Escape closes). Certificate images are 2000px renders of the original PDFs.
 - Contact: one Outlook button opens a new message to the KBTU address; the address is assembled in JavaScript.
 - Privacy statement kept: the brief lists it under required website content.
@@ -74,4 +74,10 @@ Supplied by the owner; used as coursework illustrations. Rights belong to their 
 Accepted: generator made compatible with Python versions below 3.12 (f-string quotes); `.zoom` background follows the theme; header height variable is measured and used; narrow-screen portrait width no longer depends on viewport height; hero data line is lowered to opacity .18 on screens under 900px and the text sits above it.
 Corrected: Bolt reported a sticky-header problem, but the header height is fixed at 64px in CSS; only the unused `--header-height` variable was real, so it was renamed and wired up rather than treated as a bug.
 Rejected: the `aria-pressed` flash-of-state finding, which Bolt listed and then reported as correct itself.
-Clean-up: removed the unused Vite/React/TypeScript/Tailwind/Supabase starter files and packages, the stale `backup-starter-index.html`, and the default `bolt.new` social image tags added on import; own Open Graph tags (without an external image) are now generated for all three languages.
+Clean-up: removed the unused React/TypeScript/Tailwind/Supabase starter files and packages (Vite is kept only to run the Bolt preview), the stale `backup-starter-index.html`, and the default `bolt.new` social image tags added on import; own Open Graph tags (without an external image) are now generated for all three languages.
+
+## Licence and reuse
+- Code and text: © 2026 Shugyla Serikova. Submitted as KBTU Software Engineering coursework (TSIS #01); no open-source licence is granted.
+- Fonts: Unbounded and Manrope (SIL Open Font License 1.1, Google Fonts); Noto Sans local fallback (SIL Open Font License 1.1, see assets/fonts/LICENSE.txt).
+- No CSS framework or JavaScript library is bundled. Vite is a development dependency only (MIT licence).
+- Portrait, certificates and project screenshots belong to the owner. External coursework images and the KBTU logo belong to their owners (see Image sources) and are used for a non-commercial study portfolio; any of them will be replaced on request.
